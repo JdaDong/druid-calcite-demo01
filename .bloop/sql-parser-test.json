@@ -1,0 +1,1046 @@
+{
+    "version": "1.4.0",
+    "project": {
+        "name": "sql-parser-test",
+        "directory": "/Users/jiangdadong/CodeBuddy/druid-calcite-demo01/sql-parser",
+        "workspaceDir": "/Users/jiangdadong/CodeBuddy/druid-calcite-demo01",
+        "sources": [
+            
+        ],
+        "dependencies": [
+            "sql-parser",
+            "sql-llvm-compiler"
+        ],
+        "classpath": [
+            "/Users/jiangdadong/CodeBuddy/druid-calcite-demo01/target/test-classes",
+            "/Users/jiangdadong/CodeBuddy/druid-calcite-demo01/target/classes",
+            "/Users/jiangdadong/CodeBuddy/druid-calcite-demo01/sql-parser/target/test-classes",
+            "/Users/jiangdadong/CodeBuddy/druid-calcite-demo01/sql-parser/target/classes",
+            "/Users/jiangdadong/.m2/repository/com/alibaba/druid/1.2.21/druid-1.2.21.jar",
+            "/Users/jiangdadong/.m2/repository/org/apache/calcite/calcite-core/1.36.0/calcite-core-1.36.0.jar",
+            "/Users/jiangdadong/.m2/repository/org/apache/calcite/calcite-linq4j/1.36.0/calcite-linq4j-1.36.0.jar",
+            "/Users/jiangdadong/.m2/repository/org/locationtech/jts/jts-core/1.19.0/jts-core-1.19.0.jar",
+            "/Users/jiangdadong/.m2/repository/org/locationtech/jts/io/jts-io-common/1.19.0/jts-io-common-1.19.0.jar",
+            "/Users/jiangdadong/.m2/repository/com/googlecode/json-simple/json-simple/1.1.1/json-simple-1.1.1.jar",
+            "/Users/jiangdadong/.m2/repository/org/locationtech/proj4j/proj4j/1.2.2/proj4j-1.2.2.jar",
+            "/Users/jiangdadong/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.15.0/jackson-annotations-2.15.0.jar",
+            "/Users/jiangdadong/.m2/repository/com/google/errorprone/error_prone_annotations/2.21.1/error_prone_annotations-2.21.1.jar",
+            "/Users/jiangdadong/.m2/repository/org/apache/calcite/avatica/avatica-core/1.23.0/avatica-core-1.23.0.jar",
+            "/Users/jiangdadong/.m2/repository/org/apache/calcite/avatica/avatica-metrics/1.23.0/avatica-metrics-1.23.0.jar",
+            "/Users/jiangdadong/.m2/repository/com/google/protobuf/protobuf-java/3.21.9/protobuf-java-3.21.9.jar",
+            "/Users/jiangdadong/.m2/repository/org/apache/httpcomponents/client5/httpclient5/5.1.3/httpclient5-5.1.3.jar",
+            "/Users/jiangdadong/.m2/repository/org/apache/httpcomponents/core5/httpcore5-h2/5.1.3/httpcore5-h2-5.1.3.jar",
+            "/Users/jiangdadong/.m2/repository/org/apache/httpcomponents/core5/httpcore5/5.1.3/httpcore5-5.1.3.jar",
+            "/Users/jiangdadong/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar",
+            "/Users/jiangdadong/.m2/repository/org/checkerframework/checker-qual/3.37.0/checker-qual-3.37.0.jar",
+            "/Users/jiangdadong/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.15.0/jackson-core-2.15.0.jar",
+            "/Users/jiangdadong/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.15.0/jackson-databind-2.15.0.jar",
+            "/Users/jiangdadong/.m2/repository/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.15.0/jackson-dataformat-yaml-2.15.0.jar",
+            "/Users/jiangdadong/.m2/repository/org/yaml/snakeyaml/2.0/snakeyaml-2.0.jar",
+            "/Users/jiangdadong/.m2/repository/com/google/uzaygezen/uzaygezen-core/0.2/uzaygezen-core-0.2.jar",
+            "/Users/jiangdadong/.m2/repository/com/jayway/jsonpath/json-path/2.7.0/json-path-2.7.0.jar",
+            "/Users/jiangdadong/.m2/repository/net/minidev/json-smart/2.4.7/json-smart-2.4.7.jar",
+            "/Users/jiangdadong/.m2/repository/net/minidev/accessors-smart/2.4.7/accessors-smart-2.4.7.jar",
+            "/Users/jiangdadong/.m2/repository/org/ow2/asm/asm/9.1/asm-9.1.jar",
+            "/Users/jiangdadong/.m2/repository/com/yahoo/datasketches/sketches-core/0.9.0/sketches-core-0.9.0.jar",
+            "/Users/jiangdadong/.m2/repository/com/yahoo/datasketches/memory/0.9.0/memory-0.9.0.jar",
+            "/Users/jiangdadong/.m2/repository/commons-codec/commons-codec/1.13/commons-codec-1.13.jar",
+            "/Users/jiangdadong/.m2/repository/net/hydromatic/aggdesigner-algorithm/6.0/aggdesigner-algorithm-6.0.jar",
+            "/Users/jiangdadong/.m2/repository/commons-lang/commons-lang/2.4/commons-lang-2.4.jar",
+            "/Users/jiangdadong/.m2/repository/commons-logging/commons-logging/1.1.3/commons-logging-1.1.3.jar",
+            "/Users/jiangdadong/.m2/repository/org/apache/commons/commons-dbcp2/2.9.0/commons-dbcp2-2.9.0.jar",
+            "/Users/jiangdadong/.m2/repository/org/apache/commons/commons-pool2/2.10.0/commons-pool2-2.10.0.jar",
+            "/Users/jiangdadong/.m2/repository/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.jar",
+            "/Users/jiangdadong/.m2/repository/org/apache/commons/commons-math3/3.6.1/commons-math3-3.6.1.jar",
+            "/Users/jiangdadong/.m2/repository/org/apache/commons/commons-text/1.10.0/commons-text-1.10.0.jar",
+            "/Users/jiangdadong/.m2/repository/commons-io/commons-io/2.11.0/commons-io-2.11.0.jar",
+            "/Users/jiangdadong/.m2/repository/org/codehaus/janino/commons-compiler/3.1.9/commons-compiler-3.1.9.jar",
+            "/Users/jiangdadong/.m2/repository/org/codehaus/janino/janino/3.1.9/janino-3.1.9.jar",
+            "/Users/jiangdadong/.m2/repository/com/google/guava/guava/32.1.3-jre/guava-32.1.3-jre.jar",
+            "/Users/jiangdadong/.m2/repository/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar",
+            "/Users/jiangdadong/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar",
+            "/Users/jiangdadong/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar",
+            "/Users/jiangdadong/.m2/repository/com/google/j2objc/j2objc-annotations/2.8/j2objc-annotations-2.8.jar",
+            "/Users/jiangdadong/.m2/repository/org/slf4j/slf4j-api/2.0.9/slf4j-api-2.0.9.jar",
+            "/Users/jiangdadong/.m2/repository/ch/qos/logback/logback-classic/1.4.14/logback-classic-1.4.14.jar",
+            "/Users/jiangdadong/.m2/repository/ch/qos/logback/logback-core/1.4.14/logback-core-1.4.14.jar",
+            "/Users/jiangdadong/.m2/repository/org/junit/jupiter/junit-jupiter/5.10.1/junit-jupiter-5.10.1.jar",
+            "/Users/jiangdadong/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.10.1/junit-jupiter-api-5.10.1.jar",
+            "/Users/jiangdadong/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar",
+            "/Users/jiangdadong/.m2/repository/org/junit/platform/junit-platform-commons/1.10.1/junit-platform-commons-1.10.1.jar",
+            "/Users/jiangdadong/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.10.1/junit-jupiter-params-5.10.1.jar",
+            "/Users/jiangdadong/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.10.1/junit-jupiter-engine-5.10.1.jar",
+            "/Users/jiangdadong/.m2/repository/org/junit/platform/junit-platform-engine/1.10.1/junit-platform-engine-1.10.1.jar"
+        ],
+        "out": "/Users/jiangdadong/CodeBuddy/druid-calcite-demo01/sql-parser/target",
+        "classesDir": "/Users/jiangdadong/CodeBuddy/druid-calcite-demo01/sql-parser/target/test-classes",
+        "resources": [
+            "/Users/jiangdadong/CodeBuddy/druid-calcite-demo01/sql-parser/src/test/resources"
+        ],
+        "java": {
+            "options": [
+                "-g",
+                "-target",
+                "17",
+                "-source",
+                "17",
+                "-encoding",
+                "UTF-8"
+            ]
+        },
+        "test": {
+            "frameworks": [
+                {
+                    "names": [
+                        "com.novocode.junit.JUnitFramework"
+                    ]
+                },
+                {
+                    "names": [
+                        "org.scalatest.tools.Framework",
+                        "org.scalatest.tools.ScalaTestFramework"
+                    ]
+                },
+                {
+                    "names": [
+                        "org.scalacheck.ScalaCheckFramework"
+                    ]
+                },
+                {
+                    "names": [
+                        "org.specs.runner.SpecsFramework",
+                        "org.specs2.runner.Specs2Framework",
+                        "org.specs2.runner.SpecsFramework"
+                    ]
+                },
+                {
+                    "names": [
+                        "utest.runner.Framework"
+                    ]
+                },
+                {
+                    "names": [
+                        "munit.Framework"
+                    ]
+                },
+                {
+                    "names": [
+                        "mill.testng.TestNGFramework"
+                    ]
+                }
+            ],
+            "options": {
+                "excludes": [
+                    
+                ],
+                "arguments": [
+                    {
+                        "args": [
+                            "-v",
+                            "-a"
+                        ],
+                        "framework": {
+                            "names": [
+                                "com.novocode.junit.JUnitFramework"
+                            ]
+                        }
+                    }
+                ]
+            }
+        },
+        "platform": {
+            "name": "jvm",
+            "config": {
+                "home": "/Users/jiangdadong/Library/Java/JavaVirtualMachines/openjdk-25/Contents/Home",
+                "options": [
+                    
+                ]
+            },
+            "mainClass": [
+                
+            ]
+        },
+        "resolution": {
+            "modules": [
+                {
+                    "organization": "com.google.guava",
+                    "name": "failureaccess",
+                    "version": "1.0.1",
+                    "artifacts": [
+                        {
+                            "name": "failureaccess",
+                            "path": "/Users/jiangdadong/.m2/repository/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar"
+                        },
+                        {
+                            "name": "failureaccess",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.google.guava",
+                    "name": "listenablefuture",
+                    "version": "9999.0-empty-to-avoid-conflict-with-guava",
+                    "artifacts": [
+                        {
+                            "name": "listenablefuture",
+                            "path": "/Users/jiangdadong/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.google.j2objc",
+                    "name": "j2objc-annotations",
+                    "version": "2.8",
+                    "artifacts": [
+                        {
+                            "name": "j2objc-annotations",
+                            "path": "/Users/jiangdadong/.m2/repository/com/google/j2objc/j2objc-annotations/2.8/j2objc-annotations-2.8.jar"
+                        },
+                        {
+                            "name": "j2objc-annotations",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/com/google/j2objc/j2objc-annotations/2.8/j2objc-annotations-2.8-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.google.protobuf",
+                    "name": "protobuf-java",
+                    "version": "3.21.9",
+                    "artifacts": [
+                        {
+                            "name": "protobuf-java",
+                            "path": "/Users/jiangdadong/.m2/repository/com/google/protobuf/protobuf-java/3.21.9/protobuf-java-3.21.9.jar"
+                        },
+                        {
+                            "name": "protobuf-java",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/com/google/protobuf/protobuf-java/3.21.9/protobuf-java-3.21.9-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.codehaus.janino",
+                    "name": "janino",
+                    "version": "3.1.9",
+                    "artifacts": [
+                        {
+                            "name": "janino",
+                            "path": "/Users/jiangdadong/.m2/repository/org/codehaus/janino/janino/3.1.9/janino-3.1.9.jar"
+                        },
+                        {
+                            "name": "janino",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/org/codehaus/janino/janino/3.1.9/janino-3.1.9-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "ch.qos.logback",
+                    "name": "logback-core",
+                    "version": "1.4.14",
+                    "artifacts": [
+                        {
+                            "name": "logback-core",
+                            "path": "/Users/jiangdadong/.m2/repository/ch/qos/logback/logback-core/1.4.14/logback-core-1.4.14.jar"
+                        },
+                        {
+                            "name": "logback-core",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/ch/qos/logback/logback-core/1.4.14/logback-core-1.4.14-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.yahoo.datasketches",
+                    "name": "sketches-core",
+                    "version": "0.9.0",
+                    "artifacts": [
+                        {
+                            "name": "sketches-core",
+                            "path": "/Users/jiangdadong/.m2/repository/com/yahoo/datasketches/sketches-core/0.9.0/sketches-core-0.9.0.jar"
+                        },
+                        {
+                            "name": "sketches-core",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/com/yahoo/datasketches/sketches-core/0.9.0/sketches-core-0.9.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "net.minidev",
+                    "name": "json-smart",
+                    "version": "2.4.7",
+                    "artifacts": [
+                        {
+                            "name": "json-smart",
+                            "path": "/Users/jiangdadong/.m2/repository/net/minidev/json-smart/2.4.7/json-smart-2.4.7.jar"
+                        },
+                        {
+                            "name": "json-smart",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/net/minidev/json-smart/2.4.7/json-smart-2.4.7-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.junit.platform",
+                    "name": "junit-platform-engine",
+                    "version": "1.10.1",
+                    "artifacts": [
+                        {
+                            "name": "junit-platform-engine",
+                            "path": "/Users/jiangdadong/.m2/repository/org/junit/platform/junit-platform-engine/1.10.1/junit-platform-engine-1.10.1.jar"
+                        },
+                        {
+                            "name": "junit-platform-engine",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/org/junit/platform/junit-platform-engine/1.10.1/junit-platform-engine-1.10.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.googlecode.json-simple",
+                    "name": "json-simple",
+                    "version": "1.1.1",
+                    "artifacts": [
+                        {
+                            "name": "json-simple",
+                            "path": "/Users/jiangdadong/.m2/repository/com/googlecode/json-simple/json-simple/1.1.1/json-simple-1.1.1.jar"
+                        },
+                        {
+                            "name": "json-simple",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/com/googlecode/json-simple/json-simple/1.1.1/json-simple-1.1.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.junit.platform",
+                    "name": "junit-platform-commons",
+                    "version": "1.10.1",
+                    "artifacts": [
+                        {
+                            "name": "junit-platform-commons",
+                            "path": "/Users/jiangdadong/.m2/repository/org/junit/platform/junit-platform-commons/1.10.1/junit-platform-commons-1.10.1.jar"
+                        },
+                        {
+                            "name": "junit-platform-commons",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/org/junit/platform/junit-platform-commons/1.10.1/junit-platform-commons-1.10.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.yaml",
+                    "name": "snakeyaml",
+                    "version": "2.0",
+                    "artifacts": [
+                        {
+                            "name": "snakeyaml",
+                            "path": "/Users/jiangdadong/.m2/repository/org/yaml/snakeyaml/2.0/snakeyaml-2.0.jar"
+                        },
+                        {
+                            "name": "snakeyaml",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/org/yaml/snakeyaml/2.0/snakeyaml-2.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.commons",
+                    "name": "commons-pool2",
+                    "version": "2.10.0",
+                    "artifacts": [
+                        {
+                            "name": "commons-pool2",
+                            "path": "/Users/jiangdadong/.m2/repository/org/apache/commons/commons-pool2/2.10.0/commons-pool2-2.10.0.jar"
+                        },
+                        {
+                            "name": "commons-pool2",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/org/apache/commons/commons-pool2/2.10.0/commons-pool2-2.10.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.google.uzaygezen",
+                    "name": "uzaygezen-core",
+                    "version": "0.2",
+                    "artifacts": [
+                        {
+                            "name": "uzaygezen-core",
+                            "path": "/Users/jiangdadong/.m2/repository/com/google/uzaygezen/uzaygezen-core/0.2/uzaygezen-core-0.2.jar"
+                        },
+                        {
+                            "name": "uzaygezen-core",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/com/google/uzaygezen/uzaygezen-core/0.2/uzaygezen-core-0.2-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "commons-codec",
+                    "name": "commons-codec",
+                    "version": "1.13",
+                    "artifacts": [
+                        {
+                            "name": "commons-codec",
+                            "path": "/Users/jiangdadong/.m2/repository/commons-codec/commons-codec/1.13/commons-codec-1.13.jar"
+                        },
+                        {
+                            "name": "commons-codec",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/commons-codec/commons-codec/1.13/commons-codec-1.13-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.fasterxml.jackson.dataformat",
+                    "name": "jackson-dataformat-yaml",
+                    "version": "2.15.0",
+                    "artifacts": [
+                        {
+                            "name": "jackson-dataformat-yaml",
+                            "path": "/Users/jiangdadong/.m2/repository/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.15.0/jackson-dataformat-yaml-2.15.0.jar"
+                        },
+                        {
+                            "name": "jackson-dataformat-yaml",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.15.0/jackson-dataformat-yaml-2.15.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.calcite",
+                    "name": "calcite-core",
+                    "version": "1.36.0",
+                    "artifacts": [
+                        {
+                            "name": "calcite-core",
+                            "path": "/Users/jiangdadong/.m2/repository/org/apache/calcite/calcite-core/1.36.0/calcite-core-1.36.0.jar"
+                        },
+                        {
+                            "name": "calcite-core",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/org/apache/calcite/calcite-core/1.36.0/calcite-core-1.36.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.calcite",
+                    "name": "calcite-linq4j",
+                    "version": "1.36.0",
+                    "artifacts": [
+                        {
+                            "name": "calcite-linq4j",
+                            "path": "/Users/jiangdadong/.m2/repository/org/apache/calcite/calcite-linq4j/1.36.0/calcite-linq4j-1.36.0.jar"
+                        },
+                        {
+                            "name": "calcite-linq4j",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/org/apache/calcite/calcite-linq4j/1.36.0/calcite-linq4j-1.36.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.junit.jupiter",
+                    "name": "junit-jupiter-api",
+                    "version": "5.10.1",
+                    "artifacts": [
+                        {
+                            "name": "junit-jupiter-api",
+                            "path": "/Users/jiangdadong/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.10.1/junit-jupiter-api-5.10.1.jar"
+                        },
+                        {
+                            "name": "junit-jupiter-api",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.10.1/junit-jupiter-api-5.10.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.yahoo.datasketches",
+                    "name": "memory",
+                    "version": "0.9.0",
+                    "artifacts": [
+                        {
+                            "name": "memory",
+                            "path": "/Users/jiangdadong/.m2/repository/com/yahoo/datasketches/memory/0.9.0/memory-0.9.0.jar"
+                        },
+                        {
+                            "name": "memory",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/com/yahoo/datasketches/memory/0.9.0/memory-0.9.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "net.minidev",
+                    "name": "accessors-smart",
+                    "version": "2.4.7",
+                    "artifacts": [
+                        {
+                            "name": "accessors-smart",
+                            "path": "/Users/jiangdadong/.m2/repository/net/minidev/accessors-smart/2.4.7/accessors-smart-2.4.7.jar"
+                        },
+                        {
+                            "name": "accessors-smart",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/net/minidev/accessors-smart/2.4.7/accessors-smart-2.4.7-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.codehaus.janino",
+                    "name": "commons-compiler",
+                    "version": "3.1.9",
+                    "artifacts": [
+                        {
+                            "name": "commons-compiler",
+                            "path": "/Users/jiangdadong/.m2/repository/org/codehaus/janino/commons-compiler/3.1.9/commons-compiler-3.1.9.jar"
+                        },
+                        {
+                            "name": "commons-compiler",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/org/codehaus/janino/commons-compiler/3.1.9/commons-compiler-3.1.9-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.opentest4j",
+                    "name": "opentest4j",
+                    "version": "1.3.0",
+                    "artifacts": [
+                        {
+                            "name": "opentest4j",
+                            "path": "/Users/jiangdadong/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar"
+                        },
+                        {
+                            "name": "opentest4j",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.locationtech.jts.io",
+                    "name": "jts-io-common",
+                    "version": "1.19.0",
+                    "artifacts": [
+                        {
+                            "name": "jts-io-common",
+                            "path": "/Users/jiangdadong/.m2/repository/org/locationtech/jts/io/jts-io-common/1.19.0/jts-io-common-1.19.0.jar"
+                        },
+                        {
+                            "name": "jts-io-common",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/org/locationtech/jts/io/jts-io-common/1.19.0/jts-io-common-1.19.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.google.errorprone",
+                    "name": "error_prone_annotations",
+                    "version": "2.21.1",
+                    "artifacts": [
+                        {
+                            "name": "error_prone_annotations",
+                            "path": "/Users/jiangdadong/.m2/repository/com/google/errorprone/error_prone_annotations/2.21.1/error_prone_annotations-2.21.1.jar"
+                        },
+                        {
+                            "name": "error_prone_annotations",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/com/google/errorprone/error_prone_annotations/2.21.1/error_prone_annotations-2.21.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.ow2.asm",
+                    "name": "asm",
+                    "version": "9.1",
+                    "artifacts": [
+                        {
+                            "name": "asm",
+                            "path": "/Users/jiangdadong/.m2/repository/org/ow2/asm/asm/9.1/asm-9.1.jar"
+                        },
+                        {
+                            "name": "asm",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/org/ow2/asm/asm/9.1/asm-9.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.calcite.avatica",
+                    "name": "avatica-metrics",
+                    "version": "1.23.0",
+                    "artifacts": [
+                        {
+                            "name": "avatica-metrics",
+                            "path": "/Users/jiangdadong/.m2/repository/org/apache/calcite/avatica/avatica-metrics/1.23.0/avatica-metrics-1.23.0.jar"
+                        },
+                        {
+                            "name": "avatica-metrics",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/org/apache/calcite/avatica/avatica-metrics/1.23.0/avatica-metrics-1.23.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.httpcomponents.core5",
+                    "name": "httpcore5-h2",
+                    "version": "5.1.3",
+                    "artifacts": [
+                        {
+                            "name": "httpcore5-h2",
+                            "path": "/Users/jiangdadong/.m2/repository/org/apache/httpcomponents/core5/httpcore5-h2/5.1.3/httpcore5-h2-5.1.3.jar"
+                        },
+                        {
+                            "name": "httpcore5-h2",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/org/apache/httpcomponents/core5/httpcore5-h2/5.1.3/httpcore5-h2-5.1.3-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.locationtech.proj4j",
+                    "name": "proj4j",
+                    "version": "1.2.2",
+                    "artifacts": [
+                        {
+                            "name": "proj4j",
+                            "path": "/Users/jiangdadong/.m2/repository/org/locationtech/proj4j/proj4j/1.2.2/proj4j-1.2.2.jar"
+                        },
+                        {
+                            "name": "proj4j",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/org/locationtech/proj4j/proj4j/1.2.2/proj4j-1.2.2-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.junit.jupiter",
+                    "name": "junit-jupiter-params",
+                    "version": "5.10.1",
+                    "artifacts": [
+                        {
+                            "name": "junit-jupiter-params",
+                            "path": "/Users/jiangdadong/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.10.1/junit-jupiter-params-5.10.1.jar"
+                        },
+                        {
+                            "name": "junit-jupiter-params",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.10.1/junit-jupiter-params-5.10.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.junit.jupiter",
+                    "name": "junit-jupiter",
+                    "version": "5.10.1",
+                    "artifacts": [
+                        {
+                            "name": "junit-jupiter",
+                            "path": "/Users/jiangdadong/.m2/repository/org/junit/jupiter/junit-jupiter/5.10.1/junit-jupiter-5.10.1.jar"
+                        },
+                        {
+                            "name": "junit-jupiter",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/org/junit/jupiter/junit-jupiter/5.10.1/junit-jupiter-5.10.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "commons-io",
+                    "name": "commons-io",
+                    "version": "2.11.0",
+                    "artifacts": [
+                        {
+                            "name": "commons-io",
+                            "path": "/Users/jiangdadong/.m2/repository/commons-io/commons-io/2.11.0/commons-io-2.11.0.jar"
+                        },
+                        {
+                            "name": "commons-io",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/commons-io/commons-io/2.11.0/commons-io-2.11.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apiguardian",
+                    "name": "apiguardian-api",
+                    "version": "1.1.2",
+                    "artifacts": [
+                        {
+                            "name": "apiguardian-api",
+                            "path": "/Users/jiangdadong/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar"
+                        },
+                        {
+                            "name": "apiguardian-api",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "commons-lang",
+                    "name": "commons-lang",
+                    "version": "2.4",
+                    "artifacts": [
+                        {
+                            "name": "commons-lang",
+                            "path": "/Users/jiangdadong/.m2/repository/commons-lang/commons-lang/2.4/commons-lang-2.4.jar"
+                        },
+                        {
+                            "name": "commons-lang",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/commons-lang/commons-lang/2.4/commons-lang-2.4-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.commons",
+                    "name": "commons-text",
+                    "version": "1.10.0",
+                    "artifacts": [
+                        {
+                            "name": "commons-text",
+                            "path": "/Users/jiangdadong/.m2/repository/org/apache/commons/commons-text/1.10.0/commons-text-1.10.0.jar"
+                        },
+                        {
+                            "name": "commons-text",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/org/apache/commons/commons-text/1.10.0/commons-text-1.10.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.commons",
+                    "name": "commons-lang3",
+                    "version": "3.12.0",
+                    "artifacts": [
+                        {
+                            "name": "commons-lang3",
+                            "path": "/Users/jiangdadong/.m2/repository/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.jar"
+                        },
+                        {
+                            "name": "commons-lang3",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.jayway.jsonpath",
+                    "name": "json-path",
+                    "version": "2.7.0",
+                    "artifacts": [
+                        {
+                            "name": "json-path",
+                            "path": "/Users/jiangdadong/.m2/repository/com/jayway/jsonpath/json-path/2.7.0/json-path-2.7.0.jar"
+                        },
+                        {
+                            "name": "json-path",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/com/jayway/jsonpath/json-path/2.7.0/json-path-2.7.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.fasterxml.jackson.core",
+                    "name": "jackson-core",
+                    "version": "2.15.0",
+                    "artifacts": [
+                        {
+                            "name": "jackson-core",
+                            "path": "/Users/jiangdadong/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.15.0/jackson-core-2.15.0.jar"
+                        },
+                        {
+                            "name": "jackson-core",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.15.0/jackson-core-2.15.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.httpcomponents.core5",
+                    "name": "httpcore5",
+                    "version": "5.1.3",
+                    "artifacts": [
+                        {
+                            "name": "httpcore5",
+                            "path": "/Users/jiangdadong/.m2/repository/org/apache/httpcomponents/core5/httpcore5/5.1.3/httpcore5-5.1.3.jar"
+                        },
+                        {
+                            "name": "httpcore5",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/org/apache/httpcomponents/core5/httpcore5/5.1.3/httpcore5-5.1.3-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "ch.qos.logback",
+                    "name": "logback-classic",
+                    "version": "1.4.14",
+                    "artifacts": [
+                        {
+                            "name": "logback-classic",
+                            "path": "/Users/jiangdadong/.m2/repository/ch/qos/logback/logback-classic/1.4.14/logback-classic-1.4.14.jar"
+                        },
+                        {
+                            "name": "logback-classic",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/ch/qos/logback/logback-classic/1.4.14/logback-classic-1.4.14-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.commons",
+                    "name": "commons-dbcp2",
+                    "version": "2.9.0",
+                    "artifacts": [
+                        {
+                            "name": "commons-dbcp2",
+                            "path": "/Users/jiangdadong/.m2/repository/org/apache/commons/commons-dbcp2/2.9.0/commons-dbcp2-2.9.0.jar"
+                        },
+                        {
+                            "name": "commons-dbcp2",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/org/apache/commons/commons-dbcp2/2.9.0/commons-dbcp2-2.9.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.checkerframework",
+                    "name": "checker-qual",
+                    "version": "3.37.0",
+                    "artifacts": [
+                        {
+                            "name": "checker-qual",
+                            "path": "/Users/jiangdadong/.m2/repository/org/checkerframework/checker-qual/3.37.0/checker-qual-3.37.0.jar"
+                        },
+                        {
+                            "name": "checker-qual",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/org/checkerframework/checker-qual/3.37.0/checker-qual-3.37.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.google.guava",
+                    "name": "guava",
+                    "version": "32.1.3-jre",
+                    "artifacts": [
+                        {
+                            "name": "guava",
+                            "path": "/Users/jiangdadong/.m2/repository/com/google/guava/guava/32.1.3-jre/guava-32.1.3-jre.jar"
+                        },
+                        {
+                            "name": "guava",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/com/google/guava/guava/32.1.3-jre/guava-32.1.3-jre-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.alibaba",
+                    "name": "druid",
+                    "version": "1.2.21",
+                    "artifacts": [
+                        {
+                            "name": "druid",
+                            "path": "/Users/jiangdadong/.m2/repository/com/alibaba/druid/1.2.21/druid-1.2.21.jar"
+                        },
+                        {
+                            "name": "druid",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/com/alibaba/druid/1.2.21/druid-1.2.21-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.google.code.findbugs",
+                    "name": "jsr305",
+                    "version": "3.0.2",
+                    "artifacts": [
+                        {
+                            "name": "jsr305",
+                            "path": "/Users/jiangdadong/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar"
+                        },
+                        {
+                            "name": "jsr305",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.slf4j",
+                    "name": "slf4j-api",
+                    "version": "2.0.9",
+                    "artifacts": [
+                        {
+                            "name": "slf4j-api",
+                            "path": "/Users/jiangdadong/.m2/repository/org/slf4j/slf4j-api/2.0.9/slf4j-api-2.0.9.jar"
+                        },
+                        {
+                            "name": "slf4j-api",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/org/slf4j/slf4j-api/2.0.9/slf4j-api-2.0.9-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "net.hydromatic",
+                    "name": "aggdesigner-algorithm",
+                    "version": "6.0",
+                    "artifacts": [
+                        {
+                            "name": "aggdesigner-algorithm",
+                            "path": "/Users/jiangdadong/.m2/repository/net/hydromatic/aggdesigner-algorithm/6.0/aggdesigner-algorithm-6.0.jar"
+                        },
+                        {
+                            "name": "aggdesigner-algorithm",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/net/hydromatic/aggdesigner-algorithm/6.0/aggdesigner-algorithm-6.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.junit.jupiter",
+                    "name": "junit-jupiter-engine",
+                    "version": "5.10.1",
+                    "artifacts": [
+                        {
+                            "name": "junit-jupiter-engine",
+                            "path": "/Users/jiangdadong/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.10.1/junit-jupiter-engine-5.10.1.jar"
+                        },
+                        {
+                            "name": "junit-jupiter-engine",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.10.1/junit-jupiter-engine-5.10.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.commons",
+                    "name": "commons-math3",
+                    "version": "3.6.1",
+                    "artifacts": [
+                        {
+                            "name": "commons-math3",
+                            "path": "/Users/jiangdadong/.m2/repository/org/apache/commons/commons-math3/3.6.1/commons-math3-3.6.1.jar"
+                        },
+                        {
+                            "name": "commons-math3",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/org/apache/commons/commons-math3/3.6.1/commons-math3-3.6.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.fasterxml.jackson.core",
+                    "name": "jackson-databind",
+                    "version": "2.15.0",
+                    "artifacts": [
+                        {
+                            "name": "jackson-databind",
+                            "path": "/Users/jiangdadong/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.15.0/jackson-databind-2.15.0.jar"
+                        },
+                        {
+                            "name": "jackson-databind",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.15.0/jackson-databind-2.15.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.calcite.avatica",
+                    "name": "avatica-core",
+                    "version": "1.23.0",
+                    "artifacts": [
+                        {
+                            "name": "avatica-core",
+                            "path": "/Users/jiangdadong/.m2/repository/org/apache/calcite/avatica/avatica-core/1.23.0/avatica-core-1.23.0.jar"
+                        },
+                        {
+                            "name": "avatica-core",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/org/apache/calcite/avatica/avatica-core/1.23.0/avatica-core-1.23.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "commons-logging",
+                    "name": "commons-logging",
+                    "version": "1.1.3",
+                    "artifacts": [
+                        {
+                            "name": "commons-logging",
+                            "path": "/Users/jiangdadong/.m2/repository/commons-logging/commons-logging/1.1.3/commons-logging-1.1.3.jar"
+                        },
+                        {
+                            "name": "commons-logging",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/commons-logging/commons-logging/1.1.3/commons-logging-1.1.3-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.locationtech.jts",
+                    "name": "jts-core",
+                    "version": "1.19.0",
+                    "artifacts": [
+                        {
+                            "name": "jts-core",
+                            "path": "/Users/jiangdadong/.m2/repository/org/locationtech/jts/jts-core/1.19.0/jts-core-1.19.0.jar"
+                        },
+                        {
+                            "name": "jts-core",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/org/locationtech/jts/jts-core/1.19.0/jts-core-1.19.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.httpcomponents.client5",
+                    "name": "httpclient5",
+                    "version": "5.1.3",
+                    "artifacts": [
+                        {
+                            "name": "httpclient5",
+                            "path": "/Users/jiangdadong/.m2/repository/org/apache/httpcomponents/client5/httpclient5/5.1.3/httpclient5-5.1.3.jar"
+                        },
+                        {
+                            "name": "httpclient5",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/org/apache/httpcomponents/client5/httpclient5/5.1.3/httpclient5-5.1.3-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.fasterxml.jackson.core",
+                    "name": "jackson-annotations",
+                    "version": "2.15.0",
+                    "artifacts": [
+                        {
+                            "name": "jackson-annotations",
+                            "path": "/Users/jiangdadong/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.15.0/jackson-annotations-2.15.0.jar"
+                        },
+                        {
+                            "name": "jackson-annotations",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.15.0/jackson-annotations-2.15.0-sources.jar"
+                        }
+                    ]
+                }
+            ]
+        },
+        "tags": [
+            "test"
+        ]
+    }
+}

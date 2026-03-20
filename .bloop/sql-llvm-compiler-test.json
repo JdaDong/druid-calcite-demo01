@@ -1,0 +1,114 @@
+{
+    "version": "1.4.0",
+    "project": {
+        "name": "sql-llvm-compiler-test",
+        "directory": "/Users/jiangdadong/CodeBuddy/druid-calcite-demo01",
+        "workspaceDir": "/Users/jiangdadong/CodeBuddy/druid-calcite-demo01",
+        "sources": [
+            
+        ],
+        "dependencies": [
+            "sql-llvm-compiler"
+        ],
+        "classpath": [
+            "/Users/jiangdadong/CodeBuddy/druid-calcite-demo01/target/test-classes",
+            "/Users/jiangdadong/CodeBuddy/druid-calcite-demo01/target/classes"
+        ],
+        "out": "/Users/jiangdadong/CodeBuddy/druid-calcite-demo01/target",
+        "classesDir": "/Users/jiangdadong/CodeBuddy/druid-calcite-demo01/target/test-classes",
+        "resources": [
+            "/Users/jiangdadong/CodeBuddy/druid-calcite-demo01/src/test/resources"
+        ],
+        "java": {
+            "options": [
+                "-g",
+                "-target",
+                "17",
+                "-source",
+                "17",
+                "-encoding",
+                "UTF-8"
+            ]
+        },
+        "test": {
+            "frameworks": [
+                {
+                    "names": [
+                        "com.novocode.junit.JUnitFramework"
+                    ]
+                },
+                {
+                    "names": [
+                        "org.scalatest.tools.Framework",
+                        "org.scalatest.tools.ScalaTestFramework"
+                    ]
+                },
+                {
+                    "names": [
+                        "org.scalacheck.ScalaCheckFramework"
+                    ]
+                },
+                {
+                    "names": [
+                        "org.specs.runner.SpecsFramework",
+                        "org.specs2.runner.Specs2Framework",
+                        "org.specs2.runner.SpecsFramework"
+                    ]
+                },
+                {
+                    "names": [
+                        "utest.runner.Framework"
+                    ]
+                },
+                {
+                    "names": [
+                        "munit.Framework"
+                    ]
+                },
+                {
+                    "names": [
+                        "mill.testng.TestNGFramework"
+                    ]
+                }
+            ],
+            "options": {
+                "excludes": [
+                    
+                ],
+                "arguments": [
+                    {
+                        "args": [
+                            "-v",
+                            "-a"
+                        ],
+                        "framework": {
+                            "names": [
+                                "com.novocode.junit.JUnitFramework"
+                            ]
+                        }
+                    }
+                ]
+            }
+        },
+        "platform": {
+            "name": "jvm",
+            "config": {
+                "home": "/Users/jiangdadong/Library/Java/JavaVirtualMachines/openjdk-25/Contents/Home",
+                "options": [
+                    
+                ]
+            },
+            "mainClass": [
+                
+            ]
+        },
+        "resolution": {
+            "modules": [
+                
+            ]
+        },
+        "tags": [
+            "test"
+        ]
+    }
+}

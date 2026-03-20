@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.sql.compiler</groupId>
+        <artifactId>sql-llvm-compiler</artifactId>
+        <version>1.0-SNAPSHOT</version>
+    </parent>
+
+    <artifactId>compiler-main</artifactId>
+    <name>SQL-to-Machine-Code Compiler Main</name>
+    <description>编译器主入口：串联所有编译阶段</description>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.sql.compiler</groupId>
+            <artifactId>sql-parser</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.sql.compiler</groupId>
+            <artifactId>semantic-analyzer</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.sql.compiler</groupId>
+            <artifactId>query-optimizer</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.sql.compiler</groupId>
+            <artifactId>llvm-ir-generator</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.sql.compiler</groupId>
+            <artifactId>execution-engine</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>org.slf4j</groupId>
+            <artifactId>slf4j-api</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>ch.qos.logback</groupId>
+            <artifactId>logback-classic</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter</artifactId>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-jar-plugin</artifactId>
+                <version>3.3.0</version>
+                <configuration>
+                    <archive>
+                        <manifest>
+                            <mainClass>com.sql.compiler.main.SqlCompilerMain</mainClass>
+                        </manifest>
+                    </archive>
+                </configuration>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-shade-plugin</artifactId>
+                <version>3.5.1</version>
+                <executions>
+                    <execution>
+                        <phase>package</phase>
+                        <goals>
+                            <goal>shade</goal>
+                        </goals>
+                    </execution>
+                </executions>
+            </plugin>
+        </plugins>
+    </build>
+</project>

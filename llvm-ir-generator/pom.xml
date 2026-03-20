@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.sql.compiler</groupId>
+        <artifactId>sql-llvm-compiler</artifactId>
+        <version>1.0-SNAPSHOT</version>
+    </parent>
+
+    <artifactId>llvm-ir-generator</artifactId>
+    <name>Stage 4: LLVM IR Generator</name>
+    <description>将优化后的AST/关系代数转换为LLVM IR中间表示</description>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.sql.compiler</groupId>
+            <artifactId>sql-parser</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.sql.compiler</groupId>
+            <artifactId>semantic-analyzer</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.sql.compiler</groupId>
+            <artifactId>query-optimizer</artifactId>
+        </dependency>
+
+        <!-- LLVM via JavaCPP -->
+        <dependency>
+            <groupId>org.bytedeco</groupId>
+            <artifactId>llvm-platform</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.bytedeco</groupId>
+            <artifactId>llvm</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.google.guava</groupId>
+            <artifactId>guava</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>org.slf4j</groupId>
+            <artifactId>slf4j-api</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>ch.qos.logback</groupId>
+            <artifactId>logback-classic</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter</artifactId>
+        </dependency>
+    </dependencies>
+</project>

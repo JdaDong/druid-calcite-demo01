@@ -1,0 +1,22 @@
+<configuration>
+    <appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>%d{HH:mm:ss.SSS} [%thread] %-5level %logger{20} - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <root level="INFO">
+        <appender-ref ref="STDOUT" />
+    </root>
+
+    <!-- 各编译阶段日志 -->
+    <logger name="com.sql.compiler.parser" level="INFO"/>
+    <logger name="com.sql.compiler.semantic" level="INFO"/>
+    <logger name="com.sql.compiler.optimizer" level="INFO"/>
+    <logger name="com.sql.compiler.codegen" level="INFO"/>
+    <logger name="com.sql.compiler.execution" level="INFO"/>
+
+    <!-- 抑制Calcite和Druid的冗余日志 -->
+    <logger name="org.apache.calcite" level="WARN"/>
+    <logger name="com.alibaba.druid" level="WARN"/>
+</configuration>
